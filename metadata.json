@@ -1,0 +1,6 @@
+{
+  "name": "LEARNIX",
+  "description": "Personalized academic study dashboard for Akshaya Institute of Technology, Tumkur (5th Semester Information Science, VTU) featuring courses, quizzes, question papers, flashcards, study planner, and smart study assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
